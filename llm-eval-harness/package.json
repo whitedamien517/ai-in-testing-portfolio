@@ -1,0 +1,1 @@
+{"description":"Starter evaluation harness for LLM-powered features: golden dataset, LLM-as-judge rubric scoring, deterministic grounding checks, stability measurement, and a CI regression gate.","engines":{"node":">=22.6"},"name":"llm-eval-harness","private":true,"scripts":{"eval":"node src/run.ts","eval:ci":"node src/run.ts --ci"},"type":"module","version":"0.1.0"}

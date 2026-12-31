@@ -1,0 +1,1 @@
+{"description":"LLM test-generation loop: generate Playwright tests from a page snapshot, then run-repair-prune — only tests that pass and actually assert something survive.","engines":{"node":">=22.6"},"name":"llm-test-generation","private":true,"scripts":{"generate":"node src/run.ts"},"type":"module","version":"0.1.0"}

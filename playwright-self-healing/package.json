@@ -1,0 +1,1 @@
+{"description":"Self-healing locator wrapper for Playwright: LLM-proposed locator repair with confidence scoring and a guardrail that flags heals which would mask a real regression.","engines":{"node":">=22.6"},"name":"playwright-self-healing","private":true,"scripts":{"demo":"node src/demo.ts"},"type":"module","version":"0.1.0"}
